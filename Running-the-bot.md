@@ -16,7 +16,7 @@ Coming soon
 
 Download the latest artifact from [the releases page](https://github.com/thetechnicalfox/baristabot/releases) and move it into a new folder
 
-Create a new file `.env.local` in that directory. Copy the contents from [the sample file](.env.local.sample) in the GitHub repository and paste them into this new file
+Create a new file `.env.local` in that directory. Copy the contents from [the sample file](https://github.com/thetechnicalfox/baristabot/blob/main/.env.local.sample) in the GitHub repository and paste them into this new file
 
 Fill in the required fields. Example:
 
