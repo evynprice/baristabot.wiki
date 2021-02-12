@@ -1,4 +1,3 @@
-## Guide
 ( ) Refers an optional argument
 
 [ ] Refers to a required argument
